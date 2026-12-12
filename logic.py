@@ -12,7 +12,7 @@ def process_names(name: str) -> str:
     clean_name: str = "".join(list)
     return clean_name
 
-
+# countes and find similar chars in both strings includes duplicates too
 def comman_letters(name1: str, name2: str) -> tuple[str, int]:
     name1 = process_names(name1)
     name2 = process_names(name2)
@@ -27,4 +27,4 @@ def comman_letters(name1: str, name2: str) -> tuple[str, int]:
 
     
 
-print(comman_letters(" hansihth", " Harshithodaya"))
+

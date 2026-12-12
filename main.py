@@ -28,9 +28,12 @@ def main():
    # Step 2
    number_box_with_txt(2, 3, "Canceling common letters...")
    match_letters, match_letters_count = comman_letters(name1, name2)
-   bullet_point_txt(f"")
+   bullet_point_txt(f"Matched: {match_letters}")
+   print()
+   bullet_point_txt(f"Count: {match_letters_count}")
 
-
+   # Step 3
+   number_box_with_txt(3, 3, "Eliminating letters from FLAMES...")
 
 
 if __name__ == "__main__":
