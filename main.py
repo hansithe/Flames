@@ -1,4 +1,5 @@
-from frontend import *
+from visuals import number_box_with_txt, bullet_point_txt
+from logic import comman_letters
 
 def main():
    print("=" * 65)
@@ -11,13 +12,25 @@ def main():
    print("=" * 65)
    print("=" * 65)
 
-   # taking inputs
+   # taking inputs from the user
    print()
    name1 = input("Enter first name: ")
    print()
    name2 = input("Enter second name: ")
    print()
    print("-" * 65)
+   print()
+
+   # Step 1
+   number_box_with_txt(1, 3, "Cleaning names...")
+   bullet_point_txt(f"{name1} & {name2}")
+
+   # Step 2
+   number_box_with_txt(2, 3, "Canceling common letters...")
+   match_letters, match_letters_count = comman_letters(name1, name2)
+   bullet_point_txt(f"")
+
+
 
 
 if __name__ == "__main__":
