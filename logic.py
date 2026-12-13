@@ -25,7 +25,7 @@ def comman_letters(name1: str, name2: str) -> tuple[str, int]:
     return common_chars_str, len(common_chars)
 
 
-def eliminate_letters(count: int):
+def eliminate_letters(count: int) -> str:
     list = ["F", "L", "A", "M", "E", "S"]
 
     while len(list) > 1:
@@ -33,9 +33,10 @@ def eliminate_letters(count: int):
 
         formated_text = ", ".join(list)
         dynamic_sizing_box_with_text(formated_text, list[index])
-        
 
-        break
+        list.remove(list[index])
+    return list[0]
+        
         
 
     

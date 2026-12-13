@@ -9,6 +9,7 @@ def dynamic_sizing_box_with_text(text: str, dropped_char: str):
     # padding means blank space in side the box before text or after is 3 spaces
     padding: int = 3
     target_col: int = 32
+    
     # 1. Calculate total inner width (text length + left & right padding)
     width = len(text) + (padding * 2)
 
