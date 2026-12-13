@@ -1,4 +1,4 @@
-from visuals import number_box_with_txt, bullet_point_txt
+from visuals import number_box_with_text, bullet_point_text
 from logic import comman_letters
 
 def main():
@@ -22,18 +22,18 @@ def main():
    print()
 
    # Step 1
-   number_box_with_txt(1, 3, "Cleaning names...")
-   bullet_point_txt(f"{name1} & {name2}")
+   number_box_with_text(1, 3, "Cleaning names...")
+   bullet_point_text(f"{name1} & {name2}")
 
    # Step 2
-   number_box_with_txt(2, 3, "Canceling common letters...")
+   number_box_with_text(2, 3, "Canceling common letters...")
    match_letters, match_letters_count = comman_letters(name1, name2)
-   bullet_point_txt(f"Matched: {match_letters}")
+   bullet_point_text(f"Matched: {match_letters}")
    print()
-   bullet_point_txt(f"Count: {match_letters_count}")
+   bullet_point_text(f"Count: {match_letters_count}")
 
    # Step 3
-   number_box_with_txt(3, 3, "Eliminating letters from FLAMES...")
+   number_box_with_text(3, 3, "Eliminating letters from FLAMES...")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
 from collections import Counter
+from visuals import dynamic_sizing_box_with_text
 
 # converts hansith__)i900 into hansithi. remove all symbols, numbers and leaves only alphabets
 def process_names(name: str) -> str:
@@ -24,7 +25,19 @@ def comman_letters(name1: str, name2: str) -> tuple[str, int]:
     return common_chars_str, len(common_chars)
 
 
+def eliminate_letters(count: int):
+    list = ["F", "L", "A", "M", "E", "S"]
+
+    while len(list) > 1:
+        index = (count - 1) % len(list)
+
+        formated_text = ", ".join(list)
+        dynamic_sizing_box_with_text(formated_text, list[index])
+        
+
+        break
+        
 
     
 
-
+eliminate_letters(6)
