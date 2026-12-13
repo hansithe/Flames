@@ -1,16 +1,17 @@
-from visuals import number_box_with_text, bullet_point_text
+from visuals import number_box_with_text, bullet_point_text, print_result_box
 from logic import comman_letters, eliminate_letters
 
 def main():
-   print("=" * 65)
-   print("=" * 65)
+   width: int = 65
+   print("=" * width)
+   print("=" * width)
    print()
    print(" " * 12 + "🔥     F • L • A • M • E • S     🔥")
    print()
    print(" " * 14 + "Relationship Compatibility CLI")
    print()
-   print("=" * 65)
-   print("=" * 65)
+   print("=" * width)
+   print("=" * width)
 
    # taking inputs from the user
    print()
@@ -18,7 +19,7 @@ def main():
    print()
    name2: str = input("Enter second name: ")
    print()
-   print("-" * 65)
+   print("-" * width)
    print()
 
    # Step 1
@@ -40,8 +41,19 @@ def main():
    number_box_with_text(3, 3, "Eliminating letters from FLAMES...")
    result: str = eliminate_letters(match_letters_count)
 
-   print("-" * 65)
+   print("-" * width)
    print()
+
+   # final step
+   letter_fullform: dict[str, str] = {
+      "F": "friends",
+      "L": "lovers",
+      "A": "affectionate",
+      "M": "marriage",
+      "E": "enemies",
+      "S": "sliblings"
+   }
+   print_result_box(name1, name2, result, letter_fullform[result], width)
 
 if __name__ == "__main__":
    main()

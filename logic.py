@@ -41,4 +41,3 @@ def eliminate_letters(count: int) -> str:
 
     
 
-eliminate_letters(6)
